@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://santiagoecastillo.com
+Sitemap: https://santiagoecastillo.com/sitemap.xml
